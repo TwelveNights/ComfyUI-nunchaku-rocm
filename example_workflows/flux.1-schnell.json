@@ -18,19 +18,10 @@
    "flags": {},
    "order": 0,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "model_name",
-     "locked": null,
      "name": "model_name",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "model_name"
@@ -38,15 +29,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "cpu_offload",
-     "locked": null,
      "name": "cpu_offload",
-     "nameLocked": null,
-     "removable": null,
      "shape": 7,
      "type": "COMBO",
      "widget": {
@@ -55,15 +39,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "num_blocks_on_gpu",
-     "locked": null,
      "name": "num_blocks_on_gpu",
-     "nameLocked": null,
-     "removable": null,
      "shape": 7,
      "type": "INT",
      "widget": {
@@ -74,19 +51,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "MODEL",
-     "locked": null,
      "name": "MODEL",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "MODEL",
-     "pos": null,
-     "slot_index": null,
      "links": [
       3
      ]
@@ -127,19 +94,10 @@
    "flags": {},
    "order": 1,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "clip_name1",
-     "locked": null,
      "name": "clip_name1",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "clip_name1"
@@ -147,16 +105,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "clip_name2",
-     "locked": null,
      "name": "clip_name2",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "clip_name2"
@@ -164,16 +114,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "type",
-     "locked": null,
      "name": "type",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "type"
@@ -181,15 +123,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "device",
-     "locked": null,
      "name": "device",
-     "nameLocked": null,
-     "removable": null,
      "shape": 7,
      "type": "COMBO",
      "widget": {
@@ -200,19 +135,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "CLIP",
-     "locked": null,
      "name": "CLIP",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CLIP",
-     "pos": null,
-     "slot_index": null,
      "links": [
       1
      ]
@@ -261,34 +186,16 @@
    "flags": {},
    "order": 4,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "clip",
-     "locked": null,
      "name": "clip",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CLIP",
-     "pos": null,
      "link": 1
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "text",
-     "locked": null,
      "name": "text",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "STRING",
      "widget": {
       "name": "text"
@@ -298,19 +205,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "CONDITIONING",
-     "locked": null,
      "name": "CONDITIONING",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CONDITIONING",
-     "pos": null,
-     "slot_index": null,
      "links": [
       2,
       4
@@ -342,39 +239,19 @@
    "flags": {},
    "order": 5,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "conditioning",
-     "locked": null,
      "name": "conditioning",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CONDITIONING",
-     "pos": null,
      "link": 2
     }
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "CONDITIONING",
-     "locked": null,
      "name": "CONDITIONING",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CONDITIONING",
-     "pos": null,
-     "slot_index": null,
      "links": [
       5
      ]
@@ -399,19 +276,10 @@
    "flags": {},
    "order": 2,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "vae_name",
-     "locked": null,
      "name": "vae_name",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "vae_name"
@@ -421,19 +289,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "VAE",
-     "locked": null,
      "name": "VAE",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "VAE",
-     "pos": null,
-     "slot_index": null,
      "links": [
       8
      ]
@@ -470,19 +328,10 @@
    "flags": {},
    "order": 3,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "width",
-     "locked": null,
      "name": "width",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "INT",
      "widget": {
       "name": "width"
@@ -490,16 +339,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "height",
-     "locked": null,
      "name": "height",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "INT",
      "widget": {
       "name": "height"
@@ -507,16 +348,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "batch_size",
-     "locked": null,
      "name": "batch_size",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "INT",
      "widget": {
       "name": "batch_size"
@@ -526,19 +359,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "LATENT",
-     "locked": null,
      "name": "LATENT",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "LATENT",
-     "pos": null,
-     "slot_index": null,
      "links": [
       6
      ]
@@ -573,79 +396,34 @@
    "flags": {},
    "order": 6,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "model",
-     "locked": null,
      "name": "model",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "MODEL",
-     "pos": null,
      "link": 3
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "positive",
-     "locked": null,
      "name": "positive",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CONDITIONING",
-     "pos": null,
      "link": 4
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "negative",
-     "locked": null,
      "name": "negative",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "CONDITIONING",
-     "pos": null,
      "link": 5
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "latent_image",
-     "locked": null,
      "name": "latent_image",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "LATENT",
-     "pos": null,
      "link": 6
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "seed",
-     "locked": null,
      "name": "seed",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "INT",
      "widget": {
       "name": "seed"
@@ -653,16 +431,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "steps",
-     "locked": null,
      "name": "steps",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "INT",
      "widget": {
       "name": "steps"
@@ -670,16 +440,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "cfg",
-     "locked": null,
      "name": "cfg",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "FLOAT",
      "widget": {
       "name": "cfg"
@@ -687,16 +449,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "sampler_name",
-     "locked": null,
      "name": "sampler_name",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "sampler_name"
@@ -704,16 +458,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "scheduler",
-     "locked": null,
      "name": "scheduler",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "COMBO",
      "widget": {
       "name": "scheduler"
@@ -721,16 +467,8 @@
      "link": null
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "denoise",
-     "locked": null,
      "name": "denoise",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "FLOAT",
      "widget": {
       "name": "denoise"
@@ -740,19 +478,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "LATENT",
-     "locked": null,
      "name": "LATENT",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "LATENT",
-     "pos": null,
-     "slot_index": null,
      "links": [
       7
      ]
@@ -794,54 +522,25 @@
    "flags": {},
    "order": 7,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "samples",
-     "locked": null,
      "name": "samples",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "LATENT",
-     "pos": null,
      "link": 7
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "vae",
-     "locked": null,
      "name": "vae",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "VAE",
-     "pos": null,
      "link": 8
     }
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "IMAGE",
-     "locked": null,
      "name": "IMAGE",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "IMAGE",
-     "pos": null,
-     "slot_index": null,
      "links": [
       9
      ]
@@ -865,34 +564,16 @@
    "flags": {},
    "order": 8,
    "mode": 0,
-   "showAdvanced": null,
    "inputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "images",
-     "locked": null,
      "name": "images",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "IMAGE",
-     "pos": null,
      "link": 9
     },
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "filename_prefix",
-     "locked": null,
      "name": "filename_prefix",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "STRING",
      "widget": {
       "name": "filename_prefix"
@@ -902,19 +583,9 @@
    ],
    "outputs": [
     {
-     "color_off": null,
-     "color_on": null,
-     "dir": null,
-     "label": null,
      "localized_name": "images",
-     "locked": null,
      "name": "images",
-     "nameLocked": null,
-     "removable": null,
-     "shape": null,
      "type": "IMAGE",
-     "pos": null,
-     "slot_index": null,
      "links": null
     }
    ],
@@ -1001,9 +672,7 @@
    "IMAGE"
   ]
  ],
- "floatingLinks": null,
  "groups": [],
- "definitions": null,
  "config": {},
  "extra": {
   "ds": {
@@ -1012,8 +681,7 @@
     416,
     110
    ]
-  },
-  "reroutes": null
+  }
  },
  "version": 0.4
 }
