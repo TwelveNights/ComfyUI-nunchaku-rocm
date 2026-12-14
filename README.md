@@ -35,7 +35,7 @@ Old workflows retain their IDs, widget order, defaults and links. The ten origin
 
 Start in ComfyUI's default memory mode. Repeating a seed may reuse the entire output. Change the seed when timing. The first sample includes file reads, model conversion and possible kernel builds.
 
-* **8 GB trial** — try Anima Turbo INT8 or SDXL Turbo, one image, CPU text encoding and tiled VAE decode. Test 1024² before adding controls.
+* **8 GB trial** — try SDXL, Klein 4B or Z-Image Turbo, one image, CPU text encoding and tiled VAE decode. Test 1024² before adding controls.
 * **12 GB trial** — Klein 4B or Z-Image Turbo, batch one. Enable CPU offload, start with one resident block and use tiled decode. Large references and encoders can dominate the peak.
 * **16 GB** — the five original benchmark models ran at 1024² on an RX 7800 XT. Try default mode first. For Qwen 2.1 editing use the CPU encoder setting in the supplied graph.
 * **Larger cards** — compare `--highvram` with default for repeated generations. Leave space for the encoder, VAE, reference tokens and ControlNet.
