@@ -1,6 +1,7 @@
 """Offline Manager install and template checks. Run with ComfyUI's own Python."""
 
 import argparse
+import hashlib
 from importlib import metadata, util
 import json
 from pathlib import Path
@@ -33,7 +34,17 @@ def requirements(template):
         yield "diffusion_models", "klein-amd.safetensors", "Create locally with nunchaku.quantization"
 
 
-def check_template(comfy, extra_paths, template):
+def verify_file(path, expected):
+    if Path(path).stat().st_size != expected["bytes"]:
+        return False
+    digest = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(8 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest() == expected["sha256"]
+
+
+def check_template(comfy, extra_paths, template, verify=False):
     sys.path.insert(0, str(comfy))
     import folder_paths
     from safetensors import SafetensorError, safe_open
@@ -45,7 +56,11 @@ def check_template(comfy, extra_paths, template):
     for extra in extra_paths:
         load_extra_path_config(str(extra))
     ok = True
+    catalog = json.loads((ROOT / "docs/sources.json").read_text(encoding="utf8"))
     for folder, name, url in requirements(template):
+        source = catalog.get(name)
+        if source:
+            url = f"https://huggingface.co/{source['repo']}/resolve/{source['revision']}/{source['path']}"
         path = folder_paths.get_full_path(folder, name)
         if not path:
             print(f"Missing models/{folder}/{name}\n  {url}")
@@ -55,6 +70,14 @@ def check_template(comfy, extra_paths, template):
             # Validate the header and file length, without allocating the tensor payloads.
             with safe_open(path, framework="pt") as archive:
                 print(f"{path} ({len(archive.keys())} tensors)")
+            if verify:
+                if not source:
+                    print("  Local export. Compare its inspect digest with your export report.")
+                elif verify_file(path, source):
+                    print("  SHA-256 verified", source["sha256"])
+                else:
+                    print(f"  Different file or revision. Expected SHA-256 {source['sha256']}\n  {url}")
+                    ok = False
         except (OSError, ValueError, RuntimeError, SafetensorError) as exc:
             print(f"Unreadable {path} ({exc}). Resume the original download to a .part file and verify its SHA-256.")
             ok = False
@@ -66,8 +89,11 @@ def main():
     ap.add_argument("--comfy", type=Path, default=ROOT.parents[1])
     ap.add_argument("--extra-model-paths", type=Path, action="append", default=[])
     ap.add_argument("--template", help="Installed workflow name, for example qwen-edit-2511-single")
+    ap.add_argument("--verify", action="store_true", help="Hash the selected template's public files against the catalog")
     ap.add_argument("--constraints", type=Path, help="Write pins for installed GPU packages to a new file")
     args = ap.parse_args()
+    if args.verify and not args.template:
+        ap.error("--verify requires --template")
     packages = versions()
     if args.constraints:
         with args.constraints.open("x", encoding="utf8") as f:
@@ -93,7 +119,7 @@ def main():
         path = ROOT / "example_workflows" / (args.template + ".json")
         if path.parent != ROOT / "example_workflows" or not path.is_file():
             ap.error("Choose the name of a shipped template without the .json extension")
-        ok = check_template(args.comfy.resolve(), args.extra_model_paths, path) and ok
+        ok = check_template(args.comfy.resolve(), args.extra_model_paths, path, args.verify) and ok
     return 0 if ok else 1
 
 
