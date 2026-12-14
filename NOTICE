@@ -1,0 +1,13 @@
+Quant ROCm – AMD Quantization & Acceleration
+Copyright 2026 contributors to ComfyUI-nunchaku-rocm
+
+Independent ComfyUI integration for the nunchaku-rocm derivative of Nunchaku,
+Copyright 2024 MIT HAN Lab, distributed under Apache License 2.0.
+https://github.com/nunchaku-ai/nunchaku
+https://github.com/TwelveNights/nunchaku-rocm
+
+ComfyUI supplies the host, model management, native diffusion architectures,
+conditioning and sampling. Diffusers supplies transformer implementations.
+Those projects and third-party model weights are separate distributions.
+The new examples use native ComfyUI node interfaces and sampling settings
+informed by the Comfy-Org workflow templates and model cards.
