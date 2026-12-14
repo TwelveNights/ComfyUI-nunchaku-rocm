@@ -30,8 +30,11 @@ def requirements(template):
             if key not in seen:
                 seen.add(key)
                 yield key[0], key[1], item["url"]
-    if template.stem == "klein-amd":
-        yield "diffusion_models", "klein-amd.safetensors", "Create locally with nunchaku.quantization"
+        if node["type"] == "QuantRocmLoader":
+            name = node.get("widgets_values_named", {}).get("model_name", "")
+            if name.endswith("-amd.safetensors") and ("diffusion_models", name) not in seen:
+                seen.add(("diffusion_models", name))
+                yield "diffusion_models", name, "Create locally with nunchaku.quantization (see docs/models.md)"
 
 
 def verify_file(path, expected):
