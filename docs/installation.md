@@ -49,7 +49,7 @@ Get-FileHash "$d\node.zip", "$d\nunchaku_rocm-2.0.0-py3-none-any.whl"
 & $py -s "$p\preflight.py" --template flux.2-klein-4b
 ```
 
-Compare the hashes with `SHA256SUMS`. The hook can fetch missing components. For offline use, supply them in advance. The RX 7800 XT test environment paired PyTorch 2.15 ROCm 10.2 with triton-windows 3.9 and matching SDK development files. `windows_setup.py` holds compatibility hints for older pairs. Confirm the installed versions instead of forcing that combination. Check `include/Python.h` and `libs/python312.lib` next to Python 3.12. Use the matching minor version for other Python builds. The SDK should include HIP headers. Triton may compile a launcher on first use. Current SDK wheels supply the runtime, and the pack adds the SDK include directory to Triton's AMD driver when needed.
+Compare the hashes with `SHA256SUMS`. The hook can fetch missing components. For offline use, supply them in advance. The RX 7800 XT test environment paired PyTorch 2.15 ROCm 10.2 with triton-windows 3.9 and matching SDK development files. `windows_setup.py` holds compatibility hints for older pairs. Confirm the installed versions instead of forcing that combination. Check `include/Python.h` and `libs/python312.lib` next to Python 3.12. Use the matching minor version for other Python builds. The SDK should include HIP headers. Triton may compile a launcher on first use. Current SDK wheels supply the runtime, and the pack supplies the SDK include directory during Triton driver initialization on first GPU use. It removes the temporary search path even if compilation fails.
 
 ## Recovery
 
