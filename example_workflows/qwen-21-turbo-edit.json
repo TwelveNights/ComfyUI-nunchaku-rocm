@@ -1,5 +1,5 @@
 {
-  "id": "94226c88-14ce-43ec-89ce-18325fe4697e",
+  "id": "0f4c941d-2c9e-4fd4-aa08-cecee8b3a709",
   "revision": 0,
   "last_node_id": 14,
   "last_link_id": 14,
@@ -108,12 +108,12 @@
       "widgets_values": [
         "qwen3vl_8b_int8_convrot.safetensors",
         "qwen_image",
-        "default"
+        "cpu"
       ],
       "widgets_values_named": {
         "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
         "type": "qwen_image",
-        "device": "default"
+        "device": "cpu"
       }
     },
     {
