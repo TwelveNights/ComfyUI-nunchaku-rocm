@@ -894,10 +894,10 @@
         }
       ],
       "widgets_values": [
-        "index_timestep_zero"
+        "index"
       ],
       "widgets_values_named": {
-        "reference_latents_method": "index_timestep_zero"
+        "reference_latents_method": "index"
       }
     },
     {
@@ -954,10 +954,10 @@
         }
       ],
       "widgets_values": [
-        "index_timestep_zero"
+        "index"
       ],
       "widgets_values_named": {
-        "reference_latents_method": "index_timestep_zero"
+        "reference_latents_method": "index"
       }
     }
   ],
