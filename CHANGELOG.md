@@ -1,6 +1,6 @@
 # Changes
 
-## 2.0.0 · local candidate · 2026-12-15
+## 2.0.0 · 2026-12-15
 
 Quant ROCm – AMD Quantization & Acceleration, formerly Nunchaku (ROCm). Update the existing `comfyui-nunchaku-rocm` installation with the matching `nunchaku-rocm` 2.x backend. [Installation and rollback](docs/installation.md) cover Linux and Windows portable.
 

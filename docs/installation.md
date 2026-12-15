@@ -10,11 +10,11 @@ PyTorch exposes ROCm through the `torch.cuda` API. Select the discrete GPU in a 
 
 ## Manager and in-place upgrade
 
-The existing listing and folder survive the name change. Once a compatible pair is available in Manager, update the existing listing, let Manager install requirements and run the install hook, then restart. No Registry publication is part of this build. To test now, use the local procedure below in a copy of your installation. Save the existing node folder **outside** `custom_nodes`, along with the matching backend wheel, package list and any local edits. Keep your models and outputs in place.
+The existing listing and folder survive the name change. When Manager offers 2.0.0, update the existing listing, let Manager install requirements and run the install hook, then restart. For manual setup or if Manager still shows the previous version, download `node.zip`, the wheel, the source archive and `SHA256SUMS` from the [2.0.0 release](https://github.com/TwelveNights/ComfyUI-nunchaku-rocm/releases/tag/v2.0.0). Before updating, save the existing node folder **outside** `custom_nodes`, along with the matching backend wheel, package list and any local edits. Keep your models and outputs in place.
 
 Keep exactly one active copy, including any aliases, symlinks or backend source mirrors. Preserve the folder name on upgrade. An existing Git checkout can use the matching local revision instead of extracting an archive over local edits. Keep your original installation method for future updates.
 
-## Local pair on Linux
+## Manual installation on Linux
 
 From the ComfyUI root, point `D` at the local artifacts. Use your actual node directory for `P`. Start with an empty directory on a clean install. The extraction step overwrites matching files on an upgrade, so first check the backup and any modified files.
 

@@ -8,11 +8,11 @@ Run 4-bit SVDQuant diffusion models inside ordinary ComfyUI graphs. Start with [
 
 These are individual W7900 results. Compare the sign before and after editing. Text and identity can change, especially with a second reference.
 
-**2.0 is a local release candidate.** The Registry ID stays `comfyui-nunchaku-rocm`, publisher `twelvenights`. The backend stays [nunchaku-rocm](https://github.com/TwelveNights/nunchaku-rocm) and imports as `nunchaku`. [Upgrade and recovery](docs/installation.md) · [Model guide](docs/models.md) · [Changes](CHANGELOG.md) · [Measurements](https://github.com/TwelveNights/nunchaku-rocm/blob/main/docs/quant-rocm/benchmarks.md)
+**[Download Quant ROCm 2.0.0](https://github.com/TwelveNights/ComfyUI-nunchaku-rocm/releases/tag/v2.0.0)** · [Comfy Registry](https://registry.comfy.org/nodes/comfyui-nunchaku-rocm) The Registry ID stays `comfyui-nunchaku-rocm`, publisher `twelvenights`. The backend stays [nunchaku-rocm](https://github.com/TwelveNights/nunchaku-rocm) and imports as `nunchaku`. [Upgrade and recovery](docs/installation.md) · [Model guide](docs/models.md) · [Changes](CHANGELOG.md) · [Measurements](https://github.com/TwelveNights/nunchaku-rocm/blob/main/docs/quant-rocm/benchmarks.md)
 
 ## Install
 
-1. Start from a working AMD ComfyUI. Verify that its Python sees the intended card and a nonempty HIP version. For the local build, use the matching wheel and `node.zip` from the [installation guide](docs/installation.md). For a released version, use Manager's **Update** on **Nunchaku (ROCm)** or **Quant ROCm**. Search by the original Registry ID if needed. Install one copy.
+1. Start from a working AMD ComfyUI. Verify that its Python sees the intended card and a nonempty HIP version. Use Manager's **Update** on **Nunchaku (ROCm)** or **Quant ROCm** when it offers 2.0.0. For manual installation, follow the [installation guide](docs/installation.md) with the matching wheel and `node.zip`. Search by the original Registry ID if needed. Install one copy.
 2. On Windows portable use `python_embeded\python.exe -s` from the portable root. Manager's `install.py` checks for Triton, ROCm SDK headers and Python include/libs. For manual installs run that hook with the same interpreter. Restart ComfyUI and look for **Quant ROCm**.
 3. Choose a template. Read the linked model terms and obtain the files you choose to use. Put the DiT in `models/diffusion_models`, encoders in `models/text_encoders` and VAE in `models/vae`. Existing paths and `extra_model_paths.yaml` continue to work. Refresh the model list and queue the graph.
 
