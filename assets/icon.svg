@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Quant ROCm · Pixels</title>
+  <defs>
+    <linearGradient id="graphite" x1="0" y1="0" x2="0.6" y2="1">
+      <stop stop-color="#303030"/>
+      <stop offset="0.55" stop-color="#1d1d1d"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0.1" y1="0" x2="0.6" y2="1">
+      <stop stop-color="#585858"/>
+      <stop offset="1" stop-color="#292929"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0.15" y1="0" x2="0.65" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dedede"/>
+    </linearGradient>
+    <clipPath id="opening">
+      <path d="M0 0H128V75H75V128H0Z"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="127" height="127" rx="26" fill="url(#graphite)" stroke="url(#edge)"/>
+  <path d="M61 19 C88 19 103 34 103 61 S88 103 61 103 S19 88 19 61 S34 19 61 19 Z M61 35 C44 35 35 44 35 61 S44 87 61 87 S87 78 87 61 S78 35 61 35 Z" fill-rule="evenodd" clip-path="url(#opening)" fill="url(#silver)"/>
+  <g>
+    <rect x="51" y="51" width="12" height="12" rx="1.35" fill="#737373"/>
+    <rect x="66" y="66" width="12" height="12" rx="1.35" fill="#a0a0a0"/>
+    <rect x="81" y="81" width="12" height="12" rx="1.35" fill="#cecece"/>
+    <rect x="96" y="96" width="12" height="12" rx="1.35" fill="#ffffff"/>
+  </g>
+</svg>
